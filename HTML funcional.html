@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contador</title>
+  <style>
+    body { font-family: Arial; text-align: center; padding: 50px; }
+    button { padding: 10px 20px; font-size: 18px; cursor: pointer; }
+    #numero { font-size: 48px; margin: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Mi Contador</h1>
+  <div id="numero">0</div>
+  <button onclick="contar()">Sumar +1</button>
+
+  <script>
+    let count = 0;
+    function contar() {
+      count++;
+      document.getElementById("numero").textContent = count;
+    }
+  </script>
+</body>
+</html>
